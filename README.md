@@ -80,6 +80,8 @@ The tokens are for the demo's TEST users only. A real project keeps them in secr
 
 ## Use it in your project
 
+> 📖 This demo is the walkthrough in [Chapter 17](https://k11-software-solutions.github.io/k11techlab-qa-manual/part4/17-walkthrough/) of the free K11 QA manual, *Release Readiness Agent: Shipping with Evidence*.
+
 ```yaml
 - uses: K11-Software-Solutions/k11techlab-release-gate-action@v1
 ```
